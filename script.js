@@ -1,4 +1,27 @@
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
 
+import {
+    getFirestore,
+    collection,
+    addDoc,
+    serverTimestamp
+} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+// Firebase configuration
+
+const firebaseConfig = {
+    apiKey: "AIzaSyC1-s0KBLuI5xJfuWQoAdseD18u-zJ0NjA",
+    authDomain: "how-well-do-you-know-lucky.firebaseapp.com",
+    projectId: "how-well-do-you-know-lucky",
+    storageBucket: "how-well-do-you-know-lucky.firebasestorage.app",
+    messagingSenderId: "971659291176",
+    appId: "1:971659291176:web:2caa0385dd15c3087fe31d",
+    measurementId: "G-BWH5TFVKV5"
+
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
 // Quiz questions, options and correct answers
 
 const questions = [
@@ -229,4 +252,19 @@ function showResult() {
 
     document.getElementById("result-message").textContent =
         message;
+        // Save quiz result to Firebase
+
+    addDoc(collection(db, "quizResults"), {
+        playerName: playerName,
+        score: score,
+        percentage: percentage,
+        grade: grade,
+        createdAt: serverTimestamp()
+    })
+    .then(() => {
+        console.log("Quiz result saved successfully!");
+    })
+    .catch((error) => {
+        console.error("Error saving quiz result:", error);
+    });
 }
