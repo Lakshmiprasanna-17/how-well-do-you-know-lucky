@@ -1,52 +1,42 @@
-# How Well Do You Know Lucky? 
+# 💗 How Well Do You Know Lucky?
 
 A fun and interactive quiz website where friends can test how well they know Lucky!
 
-##  About the Project
+## 🌸 Live Website
 
-This project started as a Java console-based quiz application and was later developed into a website using HTML, CSS, and JavaScript.
+[Play the Quiz](https://lakshmiprasanna-17.github.io/how-well-do-you-know-lucky/)
 
-The website has a cute pink scrapbook-inspired design.
+## ✨ Features
 
-##  Features
-
-- Enter your name before starting the quiz.
-- Answer 10 fun questions about Lucky.
-- Select answers from multiple-choice options.
-- Track your progress with a progress bar.
-- View your final score and percentage.
-- Get a grade and a fun result message.
-- Responsive design for desktop and mobile screens.
+- Enter your name and start the quiz.
+- Answer 10 multiple-choice questions.
+- View your final score, percentage and grade.
+- Player results are stored in Firebase Firestore.
+- Private admin dashboard with Google Authentication.
+- View and refresh saved player results.
+- Responsive design for mobile and desktop.
 
 ## 🛠️ Technologies Used
 
-- HTML – Website structure
-- CSS – Styling and design
-- JavaScript – Quiz functionality
-- Java – Original console-based quiz application
+- HTML
+- CSS
+- JavaScript
+- Firebase Authentication
+- Firebase Firestore
+- Git and GitHub
 
-## 📁 Project Structure
+## 🔐 Admin Dashboard
 
-```text
-javaQuizApplication/
-│
-├── images/
-├── src/
-│   └── QuizApplication.java
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
+The project includes a separate admin dashboard where the authorized administrator can log in using Google Authentication and view quiz results.
 
-##  How to Run
+## 🎀 Project Highlights
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in your web browser.
-4. Enter your name and start playing!
+This project started as a Java console-based quiz application and was developed into a live website with database integration.
 
-## 💌 Made With
+## 👩‍💻 Developed By
 
-Made with love, creativity, and lots of pink! ♡
+**Lakshmiprasanna**
+
+Integrated M.Tech – Computer Science and Engineering
+
+VIT-AP University
