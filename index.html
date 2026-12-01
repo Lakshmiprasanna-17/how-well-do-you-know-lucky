@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Well Do You Know Lucky?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="welcome-background">
+
+    <!-- Welcome Screen -->
+    <div class="quiz-card" id="welcome-screen">
+        <h1>How Well Do You Know Lucky?</h1>
+
+
+        <!-- Scrapbook picture collage -->
+        <div class="scrapbook-decor">
+
+            <div class="polaroid flowers-frame">
+            <img src="images/flowers1.jpg" alt="Pink flowers">
+            <p>little things ♡</p>
+            </div>
+
+            <div class="polaroid teddy-frame">
+                <img src="images/teddy1cropped.jpg" alt="Teddy bear">
+                <p>my comfort buddy ♡</p>
+            </div>
+
+            <div class="polaroid spider-frame">
+                <img src="images/spider2cropped.jpg"
+                    alt="Spider character">
+                <p>pink memories ♡</p>
+            </div>
+
+        </div>
+        <p>Welcome to Lucky's Quiz!</p>
+        <p>Think you know Lucky well? Let's find out!</p>
+
+        <input type="text" id="player-name"
+            placeholder="Enter your name">
+
+        <br><br>
+        <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div class="quiz-card" id="quiz-screen" style="display: none;">
+        <span class="corner-flower">✿</span>
+        <h1>Let's Play!</h1>
+
+        <p id="question-number"></p>
+
+        <div class="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+        <p class="quiz-note">a little quiz about me ⋆౨ৎ˚⟡˖</p>
+
+        <h2 id="question-text"></h2>
+
+        <div id="options-container"></div>
+
+        <p id="feedback"></p>
+
+        <button id="next-btn">Next</button>
+    </div>
+
+    <!-- Result Screen -->
+<div class="quiz-card" id="result-screen" style="display: none;">
+
+    <h1>Quiz Completed! 🎀</h1>
+
+    <p id="result-name"></p>
+
+    <div class="score-circle">
+        <h2 id="result-score"></h2>
+        <p id="result-percentage"></p>
+    </div>
+
+    <h2 id="result-grade"></h2>
+
+    <p id="result-message"></p>
+
+    <p class="thank-you">Thank you for playing! 💗</p>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
